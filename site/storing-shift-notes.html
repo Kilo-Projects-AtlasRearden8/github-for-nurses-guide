@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Storing Shift Notes &amp; Form Templates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>2. Storing Shift Notes &amp; Form Templates</h1>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">1. Getting Started</a>
+    <a href="storing-shift-notes.html">2. Shift Notes &amp; Templates</a>
+    <a href="version-control.html">3. Version Control</a>
+    <a href="publishing-guide-site.html">4. Publish a Site</a>
+  </nav>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>Now that your repository is ready, let us put something useful in it. This guide shows you how to create shift notes, store blank form templates, and keep everything organized.</p>
+    <p>Write notes in plain language, the way you would write them at the end of a shift. GitHub uses Markdown, a plain-text format that handles simple headings, lists, and bold text automatically.</p>
+
+    <h2>Step 1: Create your first shift note</h2>
+    <p>Inside your <code>shift-notes</code> folder, create a new file. Open a text editor (Notepad, TextEdit, or any editor), paste the text below, and save it as <code>shift-note-2026-12-18.md</code> inside your folder:</p>
+    <pre><code># Shift Note — December 18, 2026
+
+## Shift
+Days, 7:00 AM – 3:00 PM, Med-Surg Unit
+
+## Summary
+Quiet day shift. Two admissions, three discharges, no falls.
+
+## Handoff items
+- Room 312: new medication reconciliation needed before evening med pass.
+- Room 208: follow up on wound care consult after lunch.
+
+## Templates used
+- Medication reconciliation form
+- Discharge checklist</code></pre>
+
+    <h2>Step 2: Save the note with a commit</h2>
+    <p>In Git, saving your work is called <strong>committing</strong>. A commit is like putting a dated cover sheet on a folder of papers.</p>
+    <pre><code>git add shift-note-2026-12-18.md
+git commit -m "Add first shift note for December 18"</code></pre>
+    <p><code>git add</code> tells Git to include this file in the next save. <code>git commit -m "..."</code> creates the save with your message.</p>
+
+    <h2>Step 3: Upload to GitHub</h2>
+    <p>Your note is saved on your computer now, but not yet on GitHub. To upload it:</p>
+    <pre><code>git push origin main</code></pre>
+    <p>Refresh your repository page on GitHub and you will see your note. Click it to read your note in nicely formatted form.</p>
+
+    <h2>Step 4: Create form templates</h2>
+    <p>Blank forms are just as useful as filled-in notes. Create a folder for templates:</p>
+    <pre><code>mkdir templates</code></pre>
+    <p>Create a medication reconciliation template and save it as <code>templates/med-rec-template.md</code>:</p>
+    <pre><code># Medication Reconciliation Template
+
+Patient name: ____________________    Date: ___________
+
+Allergies: ____________________________________________
+
+Current medications:
+1. ____________________  Dose: ____  Frequency: ____
+2. ____________________  Dose: ____  Frequency: ____</code></pre>
+    <pre><code>git add templates/med-rec-template.md
+git commit -m "Add medication reconciliation template"
+git push origin main</code></pre>
+
+    <h2>Step 5: Organize with folders and dates</h2>
+    <p>Name your notes by date so they sort naturally:</p>
+    <ul>
+      <li><code>shift-note-2026-12-18.md</code></li>
+      <li><code>shift-note-2026-12-19.md</code></li>
+    </ul>
+    <p>Year-month-day order means your computer lists them in chronological order. You can group by month later if you accumulate many files.</p>
+
+    <h2>Step 6: Download a note back</h2>
+    <p>On a different computer, clone the repository again:</p>
+    <pre><code>git clone https://github.com/YOUR-USERNAME/shift-notes.git</code></pre>
+    <p>If you already have the folder, pull the latest changes:</p>
+    <pre><code>cd shift-notes
+git pull origin main</code></pre>
+
+    <p>Continue to <a href="version-control.html">Step 3: Version Control</a>.</p>
+
+    <section class="done">
+      <h3>You have finished this guide when:</h3>
+      <p>You have at least one shift note and one template stored in your repository, and you can see them both on GitHub.com.</p>
+    </section>
+
+    <footer>
+      <p><small>Copyright (c) 2026 Asdale Dynamics, LLC. Licensed under the MIT License. Educational purposes only — not medical advice.</small></p>
+    </footer>
+  </main>
+</body>
+</html>

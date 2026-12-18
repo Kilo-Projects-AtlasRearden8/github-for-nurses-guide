@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Getting Started with GitHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>1. Getting Started with GitHub</h1>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">1. Getting Started</a>
+    <a href="storing-shift-notes.html">2. Shift Notes &amp; Templates</a>
+    <a href="version-control.html">3. Version Control</a>
+    <a href="publishing-guide-site.html">4. Publish a Site</a>
+  </nav>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>If you have never touched GitHub before, you are in the right place. This guide walks you through every click, every field, and every command you need to set up your first repository. Nothing here assumes you are a programmer.</p>
+    <p>GitHub is simply a place on the internet to store files and keep a history of every change you make to them. Think of it like a filing cabinet that automatically saves every version of every paper you ever put in it. The basic features are free.</p>
+
+    <h2>Step 1: Create your GitHub account</h2>
+    <ol>
+      <li>Open your web browser and go to <a href="https://github.com/signup" target="_blank" rel="noopener">https://github.com/signup</a></li>
+      <li>Enter an email address you check regularly. GitHub will send a verification message there.</li>
+      <li>Choose a password. Make it something you can remember but that others cannot guess.</li>
+      <li>Choose a username. This is the name people will see on your profile and in your website address.</li>
+      <li>Complete the verification step GitHub shows you.</li>
+      <li>Click Create account.</li>
+    </ol>
+    <p>GitHub will send you an email. Open it and click the verify button. Without verifying your email, you cannot create repositories or upload files.</p>
+
+    <h2>Step 2: Sign in</h2>
+    <p>Go to <a href="https://github.com" target="_blank" rel="noopener">https://github.com</a> and sign in with your username or email and your password. You will see your dashboard, GitHub's home page.</p>
+
+    <h2>Step 3: Create your first repository</h2>
+    <p>A repository (or "repo") is just a folder that lives on GitHub. It can hold documents, notes, templates, images, and more.</p>
+    <ol>
+      <li>In the top right corner, click the plus sign (+) and choose <strong>New repository</strong>.</li>
+      <li>Under <strong>Repository name</strong>, type <code>shift-notes</code>. You can rename it later.</li>
+      <li>Add a short description if you like, such as "My personal shift notes and form templates."</li>
+      <li>Choose <strong>Private</strong> if you want only yourself to see these documents. Choose <strong>Public</strong> if you are comfortable with anyone reading them. For personal healthcare notes, Private is usually better.</li>
+      <li>Leave the "Initialize with a README" option unchecked for now. We will add our own files.</li>
+      <li>Click the green <strong>Create repository</strong> button.</li>
+    </ol>
+
+    <h2>Step 4: Tell Git who you are</h>
+    <p>Git needs to know your name and email so it can label each save with who made it. You only have to do this once per computer.</p>
+    <p>Open your terminal (Command Prompt, PowerShell, or Terminal) and run:</p>
+    <pre><code>git config --global user.name "Your Name"
+git config --global user.email "you@example.com"</code></pre>
+    <p>Check that it worked:</p>
+    <pre><code>git config --global --list</code></pre>
+
+    <h2>Step 5: Clone your repository</h2>
+    <p>Working on your own computer is easier than working in the browser. This is called cloning.</p>
+    <ol>
+      <li>On your repository page, click the green <strong>Code</strong> button.</li>
+      <li>Copy the URL under <strong>HTTPS</strong>. It looks like <code>https://github.com/YOUR-USERNAME/shift-notes.git</code></li>
+      <li>In your terminal, run:</li>
+    </ol>
+    <pre><code>git clone https://github.com/YOUR-USERNAME/shift-notes.git
+cd shift-notes</code></pre>
+    <p>Replace <code>YOUR-USERNAME</code> with your actual GitHub username. From now on, run all commands from inside this folder.</p>
+    <p>If GitHub asks for a password, use a <strong>personal access token</strong> instead of your regular password. Create one under <strong>Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong> with read and write access to repository contents.</p>
+
+    <h2>Step 6: Look around your folder</h2>
+    <pre><code>ls -la</code></pre>
+    <p>You will see a hidden folder called <code>.git</code>. That stores your history. Leave it alone.</p>
+    <p>Your repository is ready for files. Continue to <a href="storing-shift-notes.html">Step 2: Storing Shift Notes &amp; Templates</a>.</p>
+
+    <section class="done">
+      <h3>You have finished this guide when:</h3>
+      <p>You have a GitHub account, a repository called <code>shift-notes</code>, and a local copy of it on your computer.</p>
+    </section>
+
+    <footer>
+      <p><small>Copyright (c) 2026 Asdale Dynamics, LLC. Licensed under the MIT License. Educational purposes only — not medical advice.</small></p>
+    </footer>
+  </main>
+</body>
+</html>

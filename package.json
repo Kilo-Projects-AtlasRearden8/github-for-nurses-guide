@@ -1,0 +1,10 @@
+{
+  "name": "github-for-nurses-guide",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Beginner manual for nurses and healthcare staff new to GitHub: repo setup, shift notes, templates, version control, and a simple static guide site. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

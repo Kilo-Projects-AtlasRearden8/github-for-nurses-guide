@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Publishing a Simple Guide Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>4. Publishing a Simple Guide Site</h1>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">1. Getting Started</a>
+    <a href="storing-shift-notes.html">2. Shift Notes &amp; Templates</a>
+    <a href="version-control.html">3. Version Control</a>
+    <a href="publishing-guide-site.html">4. Publish a Site</a>
+  </nav>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>GitHub Pages is a free service that turns files in a repository into a website. No hosting fees, no domain name required.</p>
+
+    <h2>Step 1: Add the site files</h2>
+    <p>Inside your <code>shift-notes</code> folder, create these three files:</p>
+    <h3>index.html</h3>
+    <pre><code>&lt;!DOCTYPE html>
+&lt;html lang="en">
+&lt;head>
+  &lt;meta charset="UTF-8">
+  &lt;title>My Shift Notes Guide&lt;/title>
+  &lt;link rel="stylesheet" href="style.css">
+&lt;/head>
+&lt;body>
+  &lt;h1>My Shift Notes Guide&lt;/h1>
+  &lt;p>A beginner's guide to storing shift documents on GitHub.&lt;/p>
+&lt;/body>
+&lt;/html></code></pre>
+    <h3>templates.html</h3>
+    <pre><code>&lt;!DOCTYPE html>
+&lt;html lang="en">
+&lt;head>
+  &lt;meta charset="UTF-8">
+  &lt;title>Templates&lt;/title>
+  &lt;link rel="stylesheet" href="style.css">
+&lt;/head>
+&lt;body>
+  &lt;h1>Templates&lt;/h1>
+  &lt;p>Copy this into a Markdown file and fill it in each shift.&lt;/p>
+&lt;/body>
+&lt;/html></code></pre>
+    <h3>style.css</h3>
+    <pre><code>body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+}</code></pre>
+
+    <h2>Step 2: Commit and push</h2>
+    <pre><code>git add index.html templates.html style.css
+git commit -m "Add simple HTML guide site"
+git push origin main</code></pre>
+
+    <h2>Step 3: Turn on GitHub Pages</h2>
+    <ol>
+      <li>Go to your repository page on GitHub.com.</li>
+      <li>Click the <strong>Settings</strong> tab.</li>
+      <li>In the left sidebar, click <strong>Pages</strong>.</li>
+      <li>Under <strong>Source</strong>, select <strong>Deploy from a branch</strong>.</li>
+      <li>Choose branch <code>main</code> and folder <code>/ (root)</code>.</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+    <p>Wait a minute or two, refresh the Pages settings page, and click the link like <code>https://YOUR-USERNAME.github.io/shift-notes/</code> to visit your live site.</p>
+
+    <h2>Step 4: Update your site later</h2>
+    <pre><code>git add index.html
+git commit -m "Update homepage text"
+git push origin main</code></pre>
+    <p>GitHub Pages rebuilds the site after each push.</p>
+
+    <h2>Privacy</h2>
+    <p>GitHub Pages sites are public. Do not publish real patient details or anything private. Use Pages for practice content, general guides, or templates with no real names. Keep private notes in a private repository.</p>
+    <p><em>Educational purposes only. Not medical advice.</em></p>
+
+    <section class="done">
+      <h3>You have finished this guide when:</h3>
+      <p>Your HTML files are on GitHub and your site is live at a <code>github.io</code> address.</p>
+    </section>
+
+    <footer>
+      <p><small>Copyright (c) 2026 Asdale Dynamics, LLC. Licensed under the MIT License.</small></p>
+    </footer>
+  </main>
+</body>
+</html>

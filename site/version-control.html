@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Version Control for Personal Documents</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>3. Version Control for Personal Documents</h1>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">1. Getting Started</a>
+    <a href="storing-shift-notes.html">2. Shift Notes &amp; Templates</a>
+    <a href="version-control.html">3. Version Control</a>
+    <a href="publishing-guide-site.html">4. Publish a Site</a>
+  </nav>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>The most valuable thing about GitHub is not storage. It is history. Every time you commit, Git saves a snapshot of your files exactly as they were at that moment. You can look back at any past snapshot, compare it to the current version, and restore an old version if something goes wrong.</p>
+
+    <h2>Step 1: Edit an existing shift note</h2>
+    <p>Open your latest shift note in a text editor and add a new handoff item:</p>
+    <pre><code>- Room 405: discharge papers ready for pickup.</code></pre>
+    <p>Save the file. The change exists only on your computer until you commit it.</p>
+
+    <h2>Step 2: Commit the change</h2>
+    <pre><code>git add shift-note-2026-12-18.md
+git commit -m "Add discharge item to Dec 18 note"
+git push origin main</code></pre>
+    <p>GitHub now has both versions: the one from before your edit and the one after.</p>
+
+    <h2>Step 3: View your commit history</h2>
+    <pre><code>git log</code></pre>
+    <p>You will see each commit with its ID, author, date, and message. Press <code>q</code> to exit. On GitHub.com, click the <strong>commits</strong> link on your repository page to see the same history in your browser.</p>
+
+    <h2>Step 4: See exactly what changed</h2>
+    <pre><code>git diff f7e6d5c4 a1b2c3d4 -- shift-note-2026-12-18.md</code></pre>
+    <p>Replace the IDs with the first few characters of the actual commit IDs from your <code>git log</code>. Git shows lines added (with <code>+</code>) and removed (with <code>-</code>). On GitHub.com, open any commit and click the file name to see the comparison visually.</p>
+
+    <h2>Step 5: Restore an older version</h2>
+    <p>If you accidentally deleted something and want an earlier version back:</p>
+    <pre><code>git show f7e6d5c4:shift-note-2026-12-18.md</code></pre>
+    <p>To restore the old version into your current file:</p>
+    <pre><code>git checkout f7e6d5c4 -- shift-note-2026-12-18.md
+git commit -m "Restore Dec 18 note to earlier version"
+git push origin main</code></pre>
+    <p>Your file now matches the older snapshot, and the restoration itself is saved as a new commit. You never lose history by going back.</p>
+
+    <h2>Step 6: Undo a mistake</h2>
+    <p>If you committed something by mistake and have not pushed yet:</p>
+    <pre><code>git reset --soft HEAD~1</code></pre>
+    <p>If you already pushed, make a new fixing commit instead:</p>
+    <pre><code>git commit -m "Fix wrong medication dose in Dec 18 note"
+git push origin main</code></pre>
+
+    <h2>Why this matters</h2>
+    <p>You overwrite a discharge checklist template and realize a week later that you removed a step. With <code>git log</code> and <code>git checkout</code>, you can find the template as it was before the overwrite and restore it.</p>
+    <p>Keep patient names and room numbers out of public repositories. If you store real shift notes, keep the repository private and never share your personal access token.</p>
+    <p><em>Educational purposes only. Not medical advice.</em></p>
+
+    <p>Continue to <a href="publishing-guide-site.html">Step 4: Publishing a Simple Guide Site</a>.</p>
+
+    <section class="done">
+      <h3>You have finished this guide when:</h3>
+      <p>You can view your commit history, compare two versions of a file, and restore an older version of a document.</p>
+    </section>
+
+    <footer>
+      <p><small>Copyright (c) 2026 Asdale Dynamics, LLC. Licensed under the MIT License.</small></p>
+    </footer>
+  </main>
+</body>
+</html>
