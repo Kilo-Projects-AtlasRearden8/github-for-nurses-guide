@@ -4,6 +4,14 @@ A plain-English, step-by-step guide for nurses and healthcare staff who are new 
 
 Written in the warm, non-condescending style of **Asdale Dynamics, LLC** (Dylan Asdale, registered nurse turned AI author, Indiana). Part of the Asdale Dynamics library of beginner-friendly AI education, books, and practical tools.
 
+## The problem this solves
+
+If you're like many nurses and healthcare staff, you probably email your shift notes, handoff templates, and unit forms to yourself so you'll have them later. It works — until it doesn't. You overwrite a template, can't find the latest version, or lose a note when your inbox fills up. There's no history, no backup, and no way to see what changed from one shift to the next.
+
+GitHub is a free, simple place to keep those documents instead. It saves every version automatically, so you can always go back to an older copy. It works on your phone, your work computer, and your home computer. And unlike email, nothing gets buried or lost.
+
+This manual walks you through it one step at a time, like a friend would — no jargon, no assumptions, no condescension.
+
 ## Who this is for
 
 - Nurses, CNAs, and healthcare support staff who keep shift documents in email inboxes
@@ -114,7 +122,7 @@ On GitHub, go to **Settings → Pages**, set the build source to **Deploy from a
 
 ## Credit
 
-Written and maintained by **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and practical tools. Learn more at dylanasdale.github.io.
+Written and maintained by **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and practical tools. Dylan Asdale is a registered nurse turned AI author and founder of Asdale Dynamics, LLC (Indiana, formed October 2026). Learn more at dylanasdale.github.io and read The Massive AI Manual.
 
 ## License
 

@@ -1,8 +1,10 @@
 # 1. Getting Started with GitHub
 
-Welcome. If you have never touched GitHub before, you are in the right place. This guide walks you through every click, every field, and every command you need to set up your first repository. Nothing here assumes you are a programmer. GitHub is simply a place on the internet to store files and keep a history of every change you make to them.
+Welcome. If you have never touched GitHub before, you are in the right place. This guide walks you through every click, every field, and every command you need to set up your first repository. Nothing here assumes you are a programmer.
 
-Think of it like a filing cabinet that automatically saves every version of every paper you ever put in it. You can look back at last month's version of a shift note, see exactly what changed, and restore an older version if you need to. Best of all, the basic features are free.
+You probably email your shift notes, handoff templates, and unit forms to yourself so you'll have them later. It works — until it doesn't. You overwrite a template, can't find the latest version, or lose a note when your inbox fills up. There's no history, no backup, and no way to see what changed from one shift to the next.
+
+GitHub is a free place to keep those documents instead. Think of it like a filing cabinet that automatically saves every version of every paper you ever put in it. You can look back at last month's version of a shift note, see exactly what changed, and restore an older version if you need to. It works on your phone, your work computer, and your home computer. Nothing gets buried or lost. Best of all, the basic features are free.
 
 This manual was written by Asdale Dynamics, LLC, for healthcare workers who want practical tools without the jargon.
 

@@ -78,3 +78,12 @@ test("site HTML files exist with working local links", () => {
 test("no .github/workflows directory", () => {
   assert.ok(!existsSync(".github/workflows"), ".github/workflows must not exist");
 });
+
+test("site HTML files credit Asdale Dynamics, LLC", () => {
+  const htmlFiles = readdirSync("site").filter((f) => f.endsWith(".html"));
+  assert.ok(htmlFiles.length > 0, "no HTML files found in site/");
+  for (const f of htmlFiles) {
+    const html = read(join("site", f));
+    assert.match(html, /Asdale Dynamics, LLC/, `${f} missing Asdale Dynamics credit`);
+  }
+});
